@@ -1,0 +1,21 @@
+{
+  "app_titulo": "Carteirinha Digital de Vacinas",
+  "app_subtitulo": "Dra Lara Novaes Teixeira",
+
+  "cor_principal":  "#C492C9",
+  "cor_fundo_leve": "#F9F0FA",
+  "cor_borda":      "#E2C4E6",
+
+  "logo": "icons/icon-192.png",
+
+  "medico_nome":       "Dra Lara Novaes Teixeira",
+  "medico_cargo":      "Pediatra, Alergista e Imunologista",
+  "medico_crm":        "CRM 193741 / RQE 104310 e 106080",
+  "medico_instagram":  "@laranovaesalergoimuno",
+  "medico_foto":       "lara.foto.png",
+  "medico_badges":     ["UnB","UNIFESP","Clínica Pediátrica Crescer - SCS","Clínica Nativita - SP","@laranovaesalergoimuno"],
+  "medico_bio": ["Esse aplicativo foi criado com muito carinho pra você organizar a vacinação do seu filho. Vamos juntos proteger a saúde de todas as crianças!"],
+
+  "quote": "Vacinas salvam vidas!"
+}
+'
